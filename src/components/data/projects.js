@@ -1,0 +1,58 @@
+export const projects = [
+    {
+        id: 1,
+        title: 'Event Registration & Management',
+        description:
+            'Engineered a fully serverless event management platform on AWS. Integrated S3, Lambda, API Gateway, DynamoDB, and CloudFront. Features secure data storage, real-time updates, and an interactive React UI.',
+        tags: ['React.js', 'AWS Lambda', 'DynamoDB', 'CloudFront', 'S3'],
+        gradient: 'linear-gradient(135deg, #f0fdfa, #eff6ff)',
+        borderColor: 'rgba(13,148,136,0.22)',
+        accentColor: '#0d9488',
+        tagBg: '#f0fdfa',
+        emoji: '🚀',
+        link: '#',
+        github: '#',
+    },
+    {
+        id: 2,
+        title: 'PeerLink',
+        description:
+            'An exclusive networking platform for students under 26. Enables cross-campus collaboration for hackathons and projects, with an integrated event listings board, "Sell Notes" marketplace, and secure student-ID verification.',
+        tags: ['Node.js', 'PostgreSQL', 'HTML/CSS', 'JavaScript', 'Express'],
+        gradient: 'linear-gradient(135deg, #eff6ff, #dbeafe)',
+        borderColor: 'rgba(37,99,235,0.22)',
+        accentColor: '#2563eb',
+        tagBg: '#eff6ff',
+        emoji: '🔗',
+        link: '#',
+        github: '#',
+    },
+    {
+        id: 3,
+        title: 'E-Commerce Platform',
+        description:
+            'Full-featured e-commerce website with product catalog, cart management, Razorpay payment integration, Supabase backend, OTP-based auth, and admin dashboard for order management.',
+        tags: ['React.js', 'Supabase', 'Razorpay', 'Node.js', 'Vercel'],
+        gradient: 'linear-gradient(135deg, #fff7ed, #fef2f2)',
+        borderColor: 'rgba(234,88,12,0.22)',
+        accentColor: '#ea580c',
+        tagBg: '#fff7ed',
+        emoji: '🛍️',
+        link: '#',
+        github: '#',
+    },
+    {
+        id: 4,
+        title: 'SAKEC ACM Website',
+        description:
+            'Built and maintained the official website for the SAKEC ACM student chapter — featuring event pages, team profiles, QR-based attendance tracking, and admin portal.',
+        tags: ['React.js', 'Supabase', 'QR Codes', 'Vercel'],
+        gradient: 'linear-gradient(135deg, #fdf4ff, #ede9fe)',
+        borderColor: 'rgba(124,58,237,0.22)',
+        accentColor: '#7c3aed',
+        tagBg: '#fdf4ff',
+        emoji: '🏫',
+        link: '#',
+        github: '#',
+    },
+];
